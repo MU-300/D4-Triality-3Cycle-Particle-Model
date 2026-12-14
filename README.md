@@ -8,11 +8,11 @@
 
 ### 1. Axiom of Dimensionlessness & Metric-Free Formulation (無次元性および計量排除の公理)
 All algebraic operations in this framework—specifically cyclic frame-rate rotation ($C_n$) and orthogonal projection ($P_1 + P_2 = 1, \; P_1 P_2 = 0$)—are strictly defined over **dimensionless, metric-free algebraic structures**. This architecture does not incorporate external physical units (e.g., SI units such as meters, seconds, kilograms, or joules), continuous spacetime metrics, or empirical dimensional constants.
-本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（$P_1 + P_2 = 1, \; P_1 P_2 = 0$）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
+本体系におけるすべての代数的演算――すなわち基本フレームレート $C_n$ における離散回転および直交射影（ $P_1 + P_2 = 1, \; P_1 P_2 = 0$ ）――は、**物理単位や連続時空の計量を一切排除した純粋な無次元構造**の上で厳密に定義される。メートル、秒、キログラム、ジュールなどの外部計量単位や経験的な次元付き物理定数は本公理系に含まれない。
 
 ### 2. Post-Hoc Nature of Physical Scales (物理的スケールの事後性)
 Dimensional quantities (length, time, mass, energy) are neither axioms nor derived outputs of this model. Rather, physical scales are *post-hoc* interpretive labels assigned only when an external observer introduces a reference yardstick. Consequently, quantitative fitting to dimensional experimental values is explicitly **out of scope**.
-長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の**適用範囲外（Out of Scope）**とする。
+長さ・時間・質量・エネルギーなどの次元を持つ物理量は、本モデルの公理でも導出対象でもない。物理的スケールとは、観測者が外部の参照基準（ものさし）を導入した際に事後的に貼り付けられる解釈ラベルにすぎない。したがって、次元付き実験値への定量的フィッティングは本体系の **適用範囲外（Out of Scope）** とする。
 
 ### 3. Criteria for Structural & Topological Evaluation (構造的・トポロジカルな検証基準)
 The validity of this framework is evaluated solely by its discrete algebraic consistency and structural invariants across scales:
@@ -46,7 +46,7 @@ The validity of this framework is evaluated solely by its discrete algebraic con
 
 This repository presents a discrete geometric and algebraic model for the three-generation structure of the Standard Model. Rather than treating the three fermion generations as redundant copies in continuous spacetime, this framework derives them directly from the **three-fold outer automorphism ($C_3$ cycle) of the $D_4$ Dynkin diagram** and its realization inside the **24-cell (Hurwitz unit quaternions)**.
 
-本リポジトリは、素粒子標準模型における「3世代構造」の離散的・幾何学的な起源を示す概念モデルです。3つのフェルミオン世代を連続時空上の単なる重複コピーとして扱うのではなく、** $D_4$  ディンキン図形が持つ唯一の3回外部自己同型（ $C_3$ 巡回対称性）**と、その4次元球面 $S^3$ 上の**正24胞体（フルヴィッツ単元）**への射影から必然的に導かれる離散サイクルとして記述します。
+本リポジトリは、素粒子標準模型における「3世代構造」の離散的・幾何学的な起源を示す概念モデルです。3つのフェルミオン世代を連続時空上の単なる重複コピーとして扱うのではなく、  **$D_4$  ディンキン図形が持つ唯一の3回外部自己同型（ $C_3$  巡回対称性）**  と、その4次元球面 $S^3$ 上の **正24胞体（フルヴィッツ単元）** への射影から必然的に導かれる離散サイクルとして記述します。
 
 ---
 
